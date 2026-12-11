@@ -14,7 +14,9 @@ Les réponses sont utilisées uniquement pour préparer le module. Ne mettez pas
 - Nom et prénom : Alcazar Flavien
 - Adresse e-mail (université) : flavien.alcazar@etu.univ-tlse2.fr
 - Année : [X] M1 &nbsp;&nbsp; [ ] M2
-- Groupe de TD (si connu) : 
+- Groupe de TD (si connu) :
+
+- Présent au cours du 11/12
 
 ## 2. Parcours
 
