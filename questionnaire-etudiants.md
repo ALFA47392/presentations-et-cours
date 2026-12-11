@@ -16,6 +16,8 @@ Les réponses sont utilisées uniquement pour préparer le module. Ne mettez pas
 - Année : [ ] M1 &nbsp;&nbsp; [ ] M2
 - Groupe de TD (si connu) :
 
+- present au cour du 11/12/2026
+
 ## 2. Parcours
 
 - Diplôme d'entrée (licence, BUT, école, autre) et année d'obtention :
